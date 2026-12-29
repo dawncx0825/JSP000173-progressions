@@ -1,0 +1,16 @@
+name = "JSP173"
+version = "1.0.0"
+defaultTargets = ["JSP173"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "HypergraphRemovalLemma"
+git = "https://github.com/gdahia/HypergraphRemovalLemma.git"
+rev = "5c86d4a2784fb7905f72b1116f134a85814fd945"
+
+[[lean_lib]]
+name = "JSP173"
